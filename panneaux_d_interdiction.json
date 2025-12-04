@@ -1,0 +1,76 @@
+{
+  "panneaux_d_interdiction": [
+    {
+      "titre": "Interdiction de stationner",
+      "description": "Panneau rond à bordure rouge et fond bleu barré de rouge. Stationnement interdit sur la chaussée et l'accotement.",
+      "image": "panneau-interdiction-stationner.png",
+      "fichier_audio": "panneau-interdiction-stationner.mp3"
+    },
+    {
+      "titre": "Arrêt interdit",
+      "description": "Similaire au panneau d'interdiction de stationner, mais barré d'une croix rouge. L'arrêt et le stationnement sont impossibles.",
+      "image": "Panneau-stationnement-arret-interdit.png",
+      "fichier_audio": "Panneau-stationnement-arret-interdit.mp3"
+    },
+    {
+      "titre": "Accès interdit",
+      "description": "Panneau B0 indiquant l'accès interdit sur certaines voies. Circulation impossible pour tous ou certaines catégories de véhicules.",
+      "image": "panneau-B0.png",
+      "fichier_audio": "panneau-B0.mp3"
+    },
+    {
+      "titre": "Sens interdit",
+      "description": "Panneau B1, barre horizontale blanche sur fond rouge. Interdit de s'engager dans la voie à sens unique.",
+      "image": "panneau-sens-interdit.png",
+      "fichier_audio": "panneau-sens-interdit.mp3"
+    },
+    {
+      "titre": "Cédez le passage à la circulation venant de sens inverse",
+      "description": "Interdiction de s'engager sur une voie étroite si un usager y circule déjà.",
+      "image": "panneau-ceder-passage-sens-inverse.png",
+      "fichier_audio": "panneau-ceder-passage-sens-inverse.mp3"
+    },
+    {
+      "titre": "Interdiction de tourner",
+      "description": "Panneau barré d'une diagonale rouge. Interdit de tourner à gauche, droite ou faire demi-tour selon le pictogramme.",
+      "image": "Panneau-interdiction-tourner-gauche.png",
+      "fichier_audio": "Panneau-interdiction-tourner-gauche.mp3"
+    },
+    {
+      "titre": "Limitation de vitesse",
+      "description": "Panneau de limitation de vitesse. Indique la vitesse maximale autorisée.",
+      "image": "Limitation-vitesse-50.png",
+      "fichier_audio": "Limitation-vitesse-50.mp3"
+    },
+    {
+      "titre": "Arrêt obligatoire",
+      "description": "Indique un arrêt obligatoire pour péage, contrôle de police ou poste de douane.",
+      "image": "panneau-arret-obligatoire-peage.png",
+      "fichier_audio": "panneau-arret-obligatoire-peage.mp3"
+    },
+    {
+      "titre": "Interdiction de circuler sans distance minimum",
+      "description": "Interdit de laisser une distance inférieure à celle indiquée entre chaque véhicule, souvent dans les tunnels.",
+      "image": "panneau-Interdiction-de-circuler-distance-minimum.png",
+      "fichier_audio": "panneau-Interdiction-de-circuler-distance-minimum.mp3"
+    },
+    {
+      "titre": "Interdiction de dépasser",
+      "description": "Panneau B3, interdit de dépasser tous véhicules sauf deux-roues motorisés.",
+      "image": "panneau-b3-interdiction-depasser.png",
+      "fichier_audio": "panneau-b3-interdiction-depasser.mp3"
+    },
+    {
+      "titre": "Interdiction de dépasser pour poids lourds",
+      "description": "Panneau B3a, interdit aux véhicules de transport de marchandises de plus de 3,5 t de dépasser.",
+      "image": "panneau-b31-interdiction-depasser-poid-lourd.png",
+      "fichier_audio": "panneau-b31-interdiction-depasser-poid-lourd.mp3"
+    },
+    {
+      "titre": "Interdiction de klaxonner",
+      "description": "Indique que le klaxon est interdit, souvent aux abords des hôpitaux.",
+      "image": "panneau-interdiction-de-klaxonner-1.png",
+      "fichier_audio": "panneau-interdiction-de-klaxonner-1.mp3"
+    }
+  ]
+}

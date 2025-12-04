@@ -1,0 +1,184 @@
+{
+  "panneaux_d_indication": [
+    {
+      "titre": "Ralentisseur",
+      "description": "Indique la présence d'un ralentisseur de vitesse. Conseillé d'adapter sa vitesse.",
+      "image": "panneau-indication-ralentisseur.png",
+      "fichier_audio": "panneau-indication-ralentisseur.mp3"
+    },
+    {
+      "titre": "Impasse",
+      "description": "Voie sans issue (C13c), avec ou sans issue pour piétons ou cyclistes (C13d).",
+      "image": "panneau-indication-impasse.png",
+      "fichier_audio": "panneau-indication-impasse.mp3"
+    },
+    {
+      "titre": "Traversée de voies de tramway ou transport en commun",
+      "description": "Signale la traversée de voies de tramway, train ou transport en commun (C20b, C20c).",
+      "image": "panneau-indication-tramway.png",
+      "fichier_audio": "panneau-indication-tramway.mp3"
+    },
+    {
+      "titre": "Accès réglementé pour cyclistes",
+      "description": "Indique une voie ou un sens réservé aux cyclistes (C24a).",
+      "image": "panneau-voie-acces-reserve-rapide.png",
+      "fichier_audio": "panneau-voie-acces-reserve-rapide.mp3"
+    },
+    {
+      "titre": "Priorité par rapport à la circulation venant en sens inverse",
+      "description": "Indique que vous avez priorité sur les véhicules venant en sens inverse (C18).",
+      "image": "panneau-priorite-sens-inverse.png",
+      "fichier_audio": "panneau-priorite-sens-inverse.mp3"
+    },
+    {
+      "titre": "Vitesse conseillée",
+      "description": "Panneau sur fond bleu (C4a) indiquant la vitesse recommandée dans la zone.",
+      "image": "vitesse-conseillee-panneau-C4a.png",
+      "fichier_audio": "vitesse-conseillee-panneau-C4a.mp3"
+    },
+    {
+      "titre": "Parking gratuit",
+      "description": "Indique un emplacement de parking gratuit (C1a).",
+      "image": "panneau-indication-parking.png",
+      "fichier_audio": "panneau-indication-parking.mp3"
+    },
+    {
+      "titre": "Parking gratuit à durée limitée",
+      "description": "Parking gratuit à durée limitée avec contrôle par disque (C1b).",
+      "image": "panneau-indication-parking-limite.png",
+      "fichier_audio": "panneau-indication-parking-limite.mp3"
+    },
+    {
+      "titre": "Parking payant",
+      "description": "Indique un parking payant (C1c).",
+      "image": "panneau-indication-parking-payant.png",
+      "fichier_audio": "panneau-indication-parking-payant.mp3"
+    },
+    {
+      "titre": "Arrêt d’urgence",
+      "description": "Emplacement pour s’arrêter en cas d’urgence (C8).",
+      "image": "panneau-indication-arret-urgence.png",
+      "fichier_audio": "panneau-indication-arret-urgence.mp3"
+    },
+    {
+      "titre": "Station d’autopartage",
+      "description": "Indique un emplacement réservé aux véhicules d’autopartage (C9).",
+      "image": "panneau-indication-autopartage.png",
+      "fichier_audio": "panneau-indication-autopartage.mp3"
+    },
+    {
+      "titre": "Voies de détresse",
+      "description": "Indique une voie de détresse pour s’arrêter en cas de problème mécanique (C26a et C26b).",
+      "image": "panneau-indication-voies-detresse.png",
+      "fichier_audio": "panneau-indication-voies-detresse.mp3"
+    },
+    {
+      "titre": "Voie à sens unique",
+      "description": "Indique une voie à sens unique (C12).",
+      "image": "panneau-indication-sens-unique.png",
+      "fichier_audio": "panneau-indication-sens-unique.mp3"
+    },
+    {
+      "titre": "Réduction du nombre de voies",
+      "description": "Indique la réduction du nombre de voies sur une route à chaussées séparées (C28).",
+      "image": "panneau-indication-reduction-voies.png",
+      "fichier_audio": "panneau-indication-reduction-voies.mp3"
+    },
+    {
+      "titre": "Créneau de dépassement à trois voies",
+      "description": "Indique un créneau de dépassement sur trois voies (C29b et C29c).",
+      "image": "panneau-indication-trois-voies.png",
+      "fichier_audio": "panneau-indication-trois-voies.mp3"
+    },
+    {
+      "titre": "Voie verte",
+      "description": "Voie réservée aux modes de déplacement doux (C115).",
+      "image": "panneau-indication-voie-verte.png",
+      "fichier_audio": "panneau-indication-voie-verte.mp3"
+    },
+    {
+      "titre": "Piste cyclable",
+      "description": "Indique la présence d’une piste cyclable (C113).",
+      "image": "panneau-indication-piste-cyclable.png",
+      "fichier_audio": "panneau-indication-piste-cyclable.mp3"
+    },
+    {
+      "titre": "Passage piéton",
+      "description": "Signale la présence d’un passage piéton (C20).",
+      "image": "panneau-indication-passage-pietons.png",
+      "fichier_audio": "panneau-indication-passage-pietons.mp3"
+    },
+    {
+      "titre": "Modes de paiement aux péages",
+      "description": "Indique les modes de paiement : carte bancaire (C64b), espèces (C64c1) ou télépéage (C64d).",
+      "image": "panneau-indication-peage.png",
+      "fichier_audio": "panneau-indication-peage.mp3"
+    },
+    {
+      "titre": "Fin d’accès réglementé",
+      "description": "Indique la fin d’accès réglementé (C108).",
+      "image": "panneau-indication-fin-acces-reglemente.png",
+      "fichier_audio": "panneau-indication-fin-acces-reglemente.mp3"
+    },
+    {
+      "titre": "Sortie de tunnel",
+      "description": "Indique la fin d’un tunnel (C112).",
+      "image": "panneau-indication-fin-tunnel.png",
+      "fichier_audio": "panneau-indication-fin-tunnel.mp3"
+    },
+    {
+      "titre": "Fin de voie verte",
+      "description": "Indique la fin d’une voie verte (C116).",
+      "image": "panneau-indication-fin-voie-verte.png",
+      "fichier_audio": "panneau-indication-fin-voie-verte.mp3"
+    },
+    {
+      "titre": "Fin d’autoroute",
+      "description": "Indique la fin d’une autoroute (C208).",
+      "image": "panneau-indication-fin-autoroute.png",
+      "fichier_audio": "panneau-indication-fin-autoroute.mp3"
+    },
+    {
+      "titre": "Services : postes de secours",
+      "description": "Indique la présence de postes de secours (CE1).",
+      "image": "panneau-services-postes-secours.png",
+      "fichier_audio": "panneau-services-postes-secours.mp3"
+    },
+    {
+      "titre": "Services : chambres d’hôtes ou gîtes",
+      "description": "Indique la présence de chambres d’hôtes ou gîtes (CE5b).",
+      "image": "panneau-services-chambres-hotes.png",
+      "fichier_audio": "panneau-services-chambres-hotes.mp3"
+    },
+    {
+      "titre": "Services : emplacement pour pique-nique",
+      "description": "Indique un emplacement pour pique-nique (CE7).",
+      "image": "panneau-services-pique-nique.png",
+      "fichier_audio": "panneau-services-pique-nique.mp3"
+    },
+    {
+      "titre": "Services : toilettes publiques",
+      "description": "Indique la présence de toilettes accessibles au public (CE12).",
+      "image": "panneau-services-toilettes.png",
+      "fichier_audio": "panneau-services-toilettes.mp3"
+    },
+    {
+      "titre": "Services : installations adaptées aux personnes handicapées",
+      "description": "Signale des installations adaptées aux personnes à mobilité réduite (CE14).",
+      "image": "panneau-services-handicap.png",
+      "fichier_audio": "panneau-services-handicap.mp3"
+    },
+    {
+      "titre": "Services : restaurants et hôtels",
+      "description": "Indique restaurants et hôtels ouverts 7 j/7 (CE16 et CE17).",
+      "image": "panneau-services-restaurants-hotels.png",
+      "fichier_audio": "panneau-services-restaurants-hotels.mp3"
+    },
+    {
+      "titre": "Services : covoiturage",
+      "description": "Emplacement prévu pour le covoiturage (CE52).",
+      "image": "panneau-services-covoiturage.png",
+      "fichier_audio": "panneau-services-covoiturage.mp3"
+    }
+  ]
+}

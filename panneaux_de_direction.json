@@ -1,0 +1,64 @@
+{
+  "panneaux_de_direction": [
+    {
+      "titre": "Panneau à fond bleu",
+      "description": "Indique que vous empruntez le réseau autoroutier.",
+      "image": "panneau-direction-bleu.png",
+      "fichier_audio": "panneau-direction-bleu.mp3"
+    },
+    {
+      "titre": "Panneau à fond vert",
+      "description": "Indique que vous empruntez une route entre grandes agglomérations.",
+      "image": "panneau-direction-vert.png",
+      "fichier_audio": "panneau-direction-vert.mp3"
+    },
+    {
+      "titre": "Panneau à fond blanc",
+      "description": "Indique que vous empruntez une route secondaire reliant les communes environnantes.",
+      "image": "panneau-direction-blanc.png",
+      "fichier_audio": "panneau-direction-blanc.mp3"
+    },
+    {
+      "titre": "Panneau à fond jaune",
+      "description": "Indique un itinéraire temporaire, lié à des travaux ou déviation.",
+      "image": "panneau-direction-jaune.png",
+      "fichier_audio": "panneau-direction-jaune.mp3"
+    },
+    {
+      "titre": "Panneau à fond marron",
+      "description": "Indique un itinéraire touristique.",
+      "image": "panneau-direction-marron.png",
+      "fichier_audio": "panneau-direction-marron.mp3"
+    },
+    {
+      "titre": "Cartouche d’identification",
+      "description": "Donne la lettre et le numéro de la route pour repérer votre voie sur une carte.",
+      "image": "cartouche-identification.png",
+      "fichier_audio": "cartouche-identification.mp3"
+    },
+    {
+      "titre": "Panneau de signalisation avancée",
+      "description": "Indique à l’avance la direction à prendre à la prochaine intersection.",
+      "image": "panneau-direction-avancee.png",
+      "fichier_audio": "panneau-direction-avancee.mp3"
+    },
+    {
+      "titre": "Panneau de position",
+      "description": "Flèche indiquant la direction à prendre immédiatement avant l’intersection ou bifurcation.",
+      "image": "panneau-direction-position.png",
+      "fichier_audio": "panneau-direction-position.mp3"
+    },
+    {
+      "titre": "Panneau de direction obligatoire",
+      "description": "Flèche blanche sur fond bleu imposant une direction (droite, gauche, tout droit).",
+      "image": "panneau-direction-obligatoire.png",
+      "fichier_audio": "panneau-direction-obligatoire.mp3"
+    },
+    {
+      "titre": "Panneau de confirmation d’affectation des voies",
+      "description": "Indique le type de route et l’itinéraire à suivre, souvent sur autoroute avec plusieurs panneaux superposés.",
+      "image": "panneau-direction-affectation-voies.png",
+      "fichier_audio": "panneau-direction-affectation-voies.mp3"
+    }
+  ]
+}

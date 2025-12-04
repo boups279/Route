@@ -1,0 +1,214 @@
+{
+  "panneaux_de_danger": [
+    {
+      "titre": "Prochain virage à droite",
+      "description": "Annonce un virage à droite. Ralentissez et adaptez votre allure pour négocier le virage en toute sécurité.",
+      "image": "panneau-danger-virage-droite.png",
+      "fichier_audio": "panneau-danger-virage-droite.mp3"
+    },
+    {
+      "titre": "Prochain virage à gauche",
+      "description": "Annonce un virage à gauche. Ralentissez et soyez vigilant.",
+      "image": "panneau-danger-virage-gauche.png",
+      "fichier_audio": "panneau-danger-virage-gauche.mp3"
+    },
+    {
+      "titre": "Succession de virages dont le premier est à droite",
+      "description": "Soyez vigilant au resserrement de la courbure, à la visibilité du tournant et à sa longueur.",
+      "image": "panneau-danger-succession-virage-droite.png",
+      "fichier_audio": "panneau-danger-succession-virage-droite.mp3"
+    },
+    {
+      "titre": "Succession de virages dont le premier est à gauche",
+      "description": "Soyez attentif à la succession de virages et adaptez votre vitesse.",
+      "image": "panneau-danger-succession-virage-gauche.png",
+      "fichier_audio": "panneau-danger-succession-virage-gauche.mp3"
+    },
+    {
+      "titre": "Cassis ou dos d’âne",
+      "description": "Présence d’un dos d’âne ou d’un ralentisseur. Réduisez votre vitesse.",
+      "image": "panneau-danger-cassis-dos-d-ane.png",
+      "fichier_audio": "panneau-danger-cassis-dos-d-ane.mp3"
+    },
+    {
+      "titre": "Ralentisseur",
+      "description": "Présence d’un ralentisseur sur la route. Ralentissez.",
+      "image": "panneau-danger-ralentisseur.png",
+      "fichier_audio": "panneau-danger-ralentisseur.mp3"
+    },
+    {
+      "titre": "Chaussée rétrécie par la droite et la gauche",
+      "description": "La route se rétrécit des deux côtés. Adaptez votre vitesse et soyez vigilant.",
+      "image": "panneau-danger-chaussee-retrecie-droite-et-gauche.png",
+      "fichier_audio": "panneau-danger-chaussee-retrecie-droite-et-gauche.mp3"
+    },
+    {
+      "titre": "Chaussée rétrécie par la droite",
+      "description": "La route se rétrécit sur le côté droit. Soyez attentif.",
+      "image": "panneau-de-danger-chaussee-retrecie-par-la-droite.png",
+      "fichier_audio": "panneau-de-danger-chaussee-retrecie-par-la-droite.mp3"
+    },
+    {
+      "titre": "Chaussée rétrécie par la gauche",
+      "description": "La route se rétrécit sur le côté gauche. Ralentissez.",
+      "image": "panneau-danger-chaussee-retrecie-gauche.png",
+      "fichier_audio": "panneau-danger-chaussee-retrecie-gauche.mp3"
+    },
+    {
+      "titre": "Chaussée glissante, verglas fréquent",
+      "description": "Risque de manque d’adhérence. Ralentissez et maintenez une distance de sécurité.",
+      "image": "panneau-danger-chaussee-glissante-verglas.png",
+      "fichier_audio": "panneau-danger-chaussee-glissante-verglas.mp3"
+    },
+    {
+      "titre": "Pont mobile",
+      "description": "Pont pouvant se lever pour laisser passer des bateaux. Attention aux barrières et balises.",
+      "image": "panneau-danger-pont-mobile.png",
+      "fichier_audio": "panneau-danger-pont-mobile.mp3"
+    },
+    {
+      "titre": "Barrière à fonctionnement manuel",
+      "description": "Barrière manuelle sur la route. Respectez les règles de passage.",
+      "image": "panneau-danger-barriere-mobile-manuelle.png",
+      "fichier_audio": "panneau-danger-barriere-mobile-manuelle.mp3"
+    },
+    {
+      "titre": "Passage à niveau sans barrière",
+      "description": "Passage à niveau sans barrière. Soyez très vigilant.",
+      "image": "panneau-danger-passage-a-niveau-sans-barriere.png",
+      "fichier_audio": "panneau-danger-passage-a-niveau-sans-barriere.mp3"
+    },
+    {
+      "titre": "Voies de tramway",
+      "description": "Indique la présence de voies de tramway. Ralentissez et soyez attentif.",
+      "image": "panneau-danger-voies-tramway.png",
+      "fichier_audio": "panneau-danger-voies-tramway.mp3"
+    },
+    {
+      "titre": "Présence d’enfants",
+      "description": "Vitesse maximale de 30 km/h. Ce sont des usagers fragiles aux réactions imprévisibles.",
+      "image": "panneau-danger-presence-enfants.png",
+      "fichier_audio": "panneau-danger-presence-enfants.mp3"
+    },
+    {
+      "titre": "Passage piéton",
+      "description": "Indique un passage piéton. Ralentissez et cédez le passage.",
+      "image": "passage-pieton.png",
+      "fichier_audio": "passage-pieton.mp3"
+    },
+    {
+      "titre": "Danger",
+      "description": "Indique un danger général sur la route. Soyez vigilant.",
+      "image": "panneau-danger.png",
+      "fichier_audio": "panneau-danger.mp3"
+    },
+    {
+      "titre": "Passage des animaux domestiques",
+      "description": "Présence d’animaux domestiques traversant la route. Méfiez-vous de leur comportement.",
+      "image": "panneaux-danger-passage-animaux-moutons.png",
+      "fichier_audio": "panneaux-danger-passage-animaux-moutons.mp3"
+    },
+    {
+      "titre": "Passage d’animaux sauvages",
+      "description": "Présence d’animaux sauvages comme sangliers ou cerfs. Roulez plus doucement, surtout la nuit.",
+      "image": "panneau-danger-passage-animaux-sauvages.png",
+      "fichier_audio": "panneau-danger-passage-animaux-sauvages.mp3"
+    },
+    {
+      "titre": "Passage de cavaliers",
+      "description": "Indique la présence de cavaliers sur la route. Soyez attentif.",
+      "image": "panneau-danger-passage-cavaliers.png",
+      "fichier_audio": "panneau-danger-passage-cavaliers.mp3"
+    },
+    {
+      "titre": "Pente périlleuse",
+      "description": "Descente de 10 m tous les 100 m franchis. Ralentissez et adaptez votre vitesse.",
+      "image": "panneau-danger-pente.png",
+      "fichier_audio": "panneau-danger-pente.mp3"
+    },
+    {
+      "titre": "Feux tricolores",
+      "description": "Présence de feux tricolores. Respectez leur signalisation.",
+      "image": "panneau-danger-feux-tricolores.png",
+      "fichier_audio": "panneau-danger-feux-tricolores.mp3"
+    },
+    {
+      "titre": "Circulation dans les deux sens",
+      "description": "Indique une route à double sens. Soyez vigilant.",
+      "image": "panneaux-danger-circulation-deux-sens.png",
+      "fichier_audio": "panneaux-danger-circulation-deux-sens.mp3"
+    },
+    {
+      "titre": "Chutes de pierres",
+      "description": "Risque de chutes de pierres et éboulements. Ralentissez et soyez vigilant.",
+      "image": "panneau-danger-risque-chutes-de-pierres.png",
+      "fichier_audio": "panneau-danger-risque-chutes-de-pierres.mp3"
+    },
+    {
+      "titre": "Berge ou quai",
+      "description": "Attention au risque de noyade en cas de submersion du véhicule.",
+      "image": "panneau-danger-berge-quai.png",
+      "fichier_audio": "panneau-danger-berge-quai.mp3"
+    },
+    {
+      "titre": "Présence de cyclistes",
+      "description": "Cyclistes sur la route venant de différentes directions. Soyez attentif.",
+      "image": "panneau-de-danger-presence-cyclistes.png",
+      "fichier_audio": "panneau-de-danger-presence-cyclistes.mp3"
+    },
+    {
+      "titre": "Aire de danger aérien",
+      "description": "Indique une zone de danger aérien. Restez vigilant.",
+      "image": "panneau-traversee-air-danger-aerien.png",
+      "fichier_audio": "panneau-traversee-air-danger-aerien.mp3"
+    },
+    {
+      "titre": "Fort vent latéral",
+      "description": "Risque de vent latéral. Maintenez le contrôle de votre véhicule.",
+      "image": "panneau-danger-risque-vent-lateral-fort.png",
+      "fichier_audio": "panneau-danger-risque-vent-lateral-fort.mp3"
+    },
+    {
+      "titre": "Carrefour à sens giratoire",
+      "description": "Carrefour avec priorité à gauche et circulation vers la droite.",
+      "image": "panneau-de-danger-carrefour-a-sens-giratoire.png",
+      "fichier_audio": "panneau-de-danger-carrefour-a-sens-giratoire.mp3"
+    },
+    {
+      "titre": "Intersection avec priorité à droite",
+      "description": "Intersection où la priorité est à droite. Soyez vigilant.",
+      "image": "panneau-de-danger-intersection-priorite-a-droite.png",
+      "fichier_audio": "panneau-de-danger-intersection-priorite-a-droite.mp3"
+    },
+    {
+      "titre": "Intersection priorité ponctuelle",
+      "description": "Intersection où vous avez la priorité ponctuelle.",
+      "image": "panneau-de-danger-intersection-priorite-ponctuelle.png",
+      "fichier_audio": "panneau-de-danger-intersection-priorite-ponctuelle.mp3"
+    },
+    {
+      "titre": "Intersection cédez le passage",
+      "description": "Intersection avec panneau cédez le passage.",
+      "image": "panneau-AB3a.png",
+      "fichier_audio": "panneau-AB3a.mp3"
+    },
+    {
+      "titre": "Brouillards fréquents ou fumées épaisses",
+      "description": "Indique des zones sujettes à brouillards fréquents ou fumées épaisses.",
+      "image": "panneau-danger-brouillard-frequent-fumeee-epaisse.png",
+      "fichier_audio": "panneau-danger-brouillard-frequent-fumeee-epaisse.mp3"
+    },
+    {
+      "titre": "Panneau temporaire de danger",
+      "description": "Signalisation temporaire jaune indiquant un danger non permanent.",
+      "image": "panneaux-danger-temporaires.png",
+      "fichier_audio": "panneaux-danger-temporaires.mp3"
+    },
+    {
+      "titre": "Route inondée",
+      "description": "Panneau temporaire indiquant une route inondée avec restrictions de circulation.",
+      "image": "panneau-danger-temporaire-inondation.png",
+      "fichier_audio": "panneau-danger-temporaire-inondation.mp3"
+    }
+  ]
+}

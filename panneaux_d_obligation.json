@@ -1,0 +1,28 @@
+{
+  "panneaux_d_obligation": [
+    {
+      "titre": "Panneau rond bleu - Direction obligatoire",
+      "description": "Indique une direction obligatoire à suivre pour les véhicules. Prend effet immédiatement.",
+      "image": "panneau-obligation-direction.png",
+      "fichier_audio": "panneau-obligation-direction.mp3"
+    },
+    {
+      "titre": "Panneau rond bleu - Voie réservée cyclistes",
+      "description": "Indique une voie réservée aux cyclistes. L’usage de cette voie est obligatoire pour eux.",
+      "image": "panneau-obligation-voie-cycliste.png",
+      "fichier_audio": "panneau-obligation-voie-cycliste.mp3"
+    },
+    {
+      "titre": "Panneau rond bleu - Voie réservée piétons",
+      "description": "Indique une voie réservée aux piétons. L’usage de cette voie est obligatoire pour eux.",
+      "image": "panneau-obligation-voie-pieton.png",
+      "fichier_audio": "panneau-obligation-voie-pieton.mp3"
+    },
+    {
+      "titre": "Panonceau complémentaire",
+      "description": "Précise la distance à partir de laquelle l’obligation débute, sa durée ou la catégorie d’usagers concernés.",
+      "image": "panonceau-obligation.png",
+      "fichier_audio": "panonceau-obligation.mp3"
+    }
+  ]
+}
